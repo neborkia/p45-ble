@@ -35,7 +35,7 @@ Only **MIDI** is transmitted, not audio. No pairing is needed.
 2. Clone the repository and start it (the first build takes a few minutes):
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/p45-ble.git
+   git clone https://github.com/neborkia/p45-ble.git
    cd p45-ble
    docker compose up -d --build
    ```
