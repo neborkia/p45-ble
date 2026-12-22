@@ -1,0 +1,15 @@
+services:
+  p45-ble:
+    build: .
+    container_name: p45-ble
+    restart: unless-stopped
+    network_mode: host
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    environment:
+      BLE_NAME: P45-BLE
+      PIANO: Digital Piano
+    devices:
+      - /dev/snd/seq
+
